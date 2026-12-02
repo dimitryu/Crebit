@@ -606,5 +606,13 @@
     "date": "2026-11-26",
     "description": "מקולט",
     "createdAt": 1795719713047
+  },
+  {
+    "id": "mx6a80xp770xpc",
+    "type": "e",
+    "amount": 100,
+    "date": "2026-12-02",
+    "description": "כרדיטכארד",
+    "createdAt": 1796225394877
   }
 ]
