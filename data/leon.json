@@ -970,5 +970,13 @@
     "date": "2026-11-28",
     "description": "מזומן",
     "createdAt": 1795892546821
+  },
+  {
+    "id": "mx5rr5gmh8fowy",
+    "type": "i",
+    "amount": 8,
+    "date": "2026-12-02",
+    "description": "נסיעה",
+    "createdAt": 1796194374502
   }
 ]
