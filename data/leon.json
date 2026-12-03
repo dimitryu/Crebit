@@ -978,5 +978,13 @@
     "date": "2026-12-02",
     "description": "נסיעה",
     "createdAt": 1796194374502
+  },
+  {
+    "id": "mx7ou4xljd2ppk",
+    "type": "e",
+    "amount": 200,
+    "date": "2026-12-03",
+    "description": "כרטיס",
+    "createdAt": 1796310407289
   }
 ]
