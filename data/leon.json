@@ -986,5 +986,13 @@
     "date": "2026-12-03",
     "description": "כרטיס",
     "createdAt": 1796310407289
+  },
+  {
+    "id": "mxbsajlh8r4vyc",
+    "type": "e",
+    "amount": 30,
+    "date": "2026-12-06",
+    "description": "Roblox",
+    "createdAt": 1796558076341
   }
 ]
