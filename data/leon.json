@@ -1002,5 +1002,13 @@
     "date": "2026-12-06",
     "description": "כרדיטכארד",
     "createdAt": 1796558380629
+  },
+  {
+    "id": "mxem4rxtbcq4ps",
+    "type": "i",
+    "amount": 400,
+    "date": "2026-12-08",
+    "description": "חוג כדור יד",
+    "createdAt": 1796729128049
   }
 ]
