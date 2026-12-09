@@ -614,5 +614,13 @@
     "date": "2026-12-02",
     "description": "כרדיטכארד",
     "createdAt": 1796225394877
+  },
+  {
+    "id": "mxfyzjbhmlgz0q",
+    "type": "e",
+    "amount": 100,
+    "date": "2026-12-09",
+    "description": "כרדיטכארד",
+    "createdAt": 1796811184781
   }
 ]
