@@ -1018,5 +1018,13 @@
     "date": "2026-12-09",
     "description": "מזומן",
     "createdAt": 1796816218212
+  },
+  {
+    "id": "mxg1zps6x333pg",
+    "type": "e",
+    "amount": 11,
+    "date": "2026-12-09",
+    "description": "לאוולין",
+    "createdAt": 1796816232006
   }
 ]
