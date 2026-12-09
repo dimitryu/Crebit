@@ -630,5 +630,13 @@
     "date": "2026-12-09",
     "description": "מלאון",
     "createdAt": 1796816249811
+  },
+  {
+    "id": "mxgmx3z2mpabeg",
+    "type": "i",
+    "amount": 55,
+    "date": "2026-12-09",
+    "description": "מקולט",
+    "createdAt": 1796851382366
   }
 ]
