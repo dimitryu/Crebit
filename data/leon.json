@@ -1010,5 +1010,13 @@
     "date": "2026-12-08",
     "description": "חוג כדור יד",
     "createdAt": 1796729128049
+  },
+  {
+    "id": "mxg1zf50e8cjlt",
+    "type": "e",
+    "amount": 50,
+    "date": "2026-12-09",
+    "description": "מזומן",
+    "createdAt": 1796816218212
   }
 ]
