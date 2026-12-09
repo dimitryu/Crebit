@@ -622,5 +622,13 @@
     "date": "2026-12-09",
     "description": "כרדיטכארד",
     "createdAt": 1796811184781
+  },
+  {
+    "id": "mxg203irzx480q",
+    "type": "i",
+    "amount": 11,
+    "date": "2026-12-09",
+    "description": "מלאון",
+    "createdAt": 1796816249811
   }
 ]
