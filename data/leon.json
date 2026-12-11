@@ -1042,5 +1042,13 @@
     "date": "2026-12-11",
     "description": "Whitepool",
     "createdAt": 1796974614645
+  },
+  {
+    "id": "mxir64a7sarwve",
+    "type": "e",
+    "amount": 400,
+    "date": "2026-12-11",
+    "description": "כרטיס",
+    "createdAt": 1796979453487
   }
 ]
