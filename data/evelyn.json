@@ -654,5 +654,13 @@
     "date": "2026-12-13",
     "description": "מקולט",
     "createdAt": 1797165579150
+  },
+  {
+    "id": "mxnkdp4uqrw15x",
+    "type": "i",
+    "amount": 100,
+    "date": "2026-12-14",
+    "description": "כרטיס",
+    "createdAt": 1797270380670
   }
 ]
