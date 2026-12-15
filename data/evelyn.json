@@ -662,5 +662,13 @@
     "date": "2026-12-14",
     "description": "כרטיס",
     "createdAt": 1797270380670
+  },
+  {
+    "id": "mxonn4ffyz6hql",
+    "type": "i",
+    "amount": 72,
+    "date": "2026-12-15",
+    "description": "מקולט",
+    "createdAt": 1797336325419
   }
 ]
