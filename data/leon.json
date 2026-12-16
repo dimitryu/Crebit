@@ -1050,5 +1050,13 @@
     "date": "2026-12-11",
     "description": "כרטיס",
     "createdAt": 1796979453487
+  },
+  {
+    "id": "mxq54n0dlfpqp3",
+    "type": "e",
+    "amount": 200,
+    "date": "2026-12-16",
+    "description": "כרדיטכארד",
+    "createdAt": 1797426162301
   }
 ]
