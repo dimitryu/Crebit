@@ -678,5 +678,13 @@
     "date": "2026-12-20",
     "description": "כרדיטכארד",
     "createdAt": 1797761783092
+  },
+  {
+    "id": "mxvtpk1457zmcu",
+    "type": "i",
+    "amount": 80,
+    "date": "2026-12-20",
+    "description": "מקולט",
+    "createdAt": 1797769779880
   }
 ]
