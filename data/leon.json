@@ -1058,5 +1058,13 @@
     "date": "2026-12-16",
     "description": "כרדיטכארד",
     "createdAt": 1797426162301
+  },
+  {
+    "id": "mxwwbsrltkrtyk",
+    "type": "e",
+    "amount": 100,
+    "date": "2026-12-21",
+    "description": "כרטיס",
+    "createdAt": 1797834643041
   }
 ]
