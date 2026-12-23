@@ -1066,5 +1066,13 @@
     "date": "2026-12-21",
     "description": "כרטיס",
     "createdAt": 1797834643041
+  },
+  {
+    "id": "my04nisasqp85k",
+    "type": "e",
+    "amount": 200,
+    "date": "2026-12-23",
+    "description": "כרדיטכארד",
+    "createdAt": 1798030025434
   }
 ]
