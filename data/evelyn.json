@@ -694,5 +694,13 @@
     "date": "2026-12-23",
     "description": "כרדיטכארד",
     "createdAt": 1798013820318
+  },
+  {
+    "id": "my04nvjb3lpssq",
+    "type": "i",
+    "amount": 45,
+    "date": "2026-12-23",
+    "description": "מקולט",
+    "createdAt": 1798030041959
   }
 ]
