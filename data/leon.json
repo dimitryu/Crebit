@@ -1074,5 +1074,13 @@
     "date": "2026-12-23",
     "description": "כרדיטכארד",
     "createdAt": 1798030025434
+  },
+  {
+    "id": "my2vg7k7d7dct1",
+    "type": "e",
+    "amount": 50,
+    "date": "2026-12-25",
+    "description": "סרט",
+    "createdAt": 1798195966279
   }
 ]
