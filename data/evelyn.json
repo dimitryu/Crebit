@@ -710,5 +710,13 @@
     "date": "2026-12-27",
     "description": "מקולט",
     "createdAt": 1798381838179
+  },
+  {
+    "id": "my7908qyi0x0k5",
+    "type": "i",
+    "amount": 20,
+    "date": "2026-12-28",
+    "description": "מקולט",
+    "createdAt": 1798460600650
   }
 ]
